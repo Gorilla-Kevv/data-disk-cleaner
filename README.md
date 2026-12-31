@@ -54,4 +54,4 @@ Windows 数据盘（D:/E:/F: 等非系统盘）安全清理与空间审计的 Ag
 
 ## License
 
-MIT
+[MITNC-1.1](./LICENSE)
